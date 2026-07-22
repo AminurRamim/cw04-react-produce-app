@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cw04-react-produce-app/static/css/main.af98667b.css",
+    "main.js": "/cw04-react-produce-app/static/js/main.43f0846f.js",
+    "static/js/453.0c0ec235.chunk.js": "/cw04-react-produce-app/static/js/453.0c0ec235.chunk.js",
+    "index.html": "/cw04-react-produce-app/index.html",
+    "main.af98667b.css.map": "/cw04-react-produce-app/static/css/main.af98667b.css.map",
+    "main.43f0846f.js.map": "/cw04-react-produce-app/static/js/main.43f0846f.js.map",
+    "453.0c0ec235.chunk.js.map": "/cw04-react-produce-app/static/js/453.0c0ec235.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.af98667b.css",
+    "static/js/main.43f0846f.js"
+  ]
+}
